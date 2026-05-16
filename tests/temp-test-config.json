@@ -1,0 +1,1 @@
+{"app":{"mode":"учебный","port":3001,"trustedOrigins":["http://localhost:5173","http://localhost:3001"],"rateLimits":{"readPerMinute":60,"writePerMinute":20}}}
